@@ -1,8 +1,8 @@
 {
-  "version": "1.9.60",
+  "version": "1.9.61",
   "date": "2026-12-02",
-  "notes": "- Google 계정 연결을 허락한 시험 사용자에게도 열었어요",
-  "url": "https://raw.githubusercontent.com/kkumanix/total-calendar/main/DeskCal-app-1.9.60.zip",
-  "sha256": "320a50b4a0fff5562dcd37f02cd8445f71625dd1a215129974cfb53dc128fe7f",
-  "size": 27487342
+  "notes": "- Google 계정 연결 시험 사용자 확인을 더 튼튼하게 (회사 네트워크에서도)\n- 버튼이 안 보이면 설정에 이유가 나와요",
+  "url": "https://raw.githubusercontent.com/kkumanix/total-calendar/main/DeskCal-app-1.9.61.zip",
+  "sha256": "8c03f74902583214757f33d5d98021889fb8544f07ffd011005325a8cdcde316",
+  "size": 27488255
 }
