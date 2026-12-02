@@ -1,8 +1,8 @@
 {
-  "version": "1.9.61",
+  "version": "1.9.62",
   "date": "2026-12-02",
-  "notes": "- Google 계정 연결 시험 사용자 확인을 더 튼튼하게 (회사 네트워크에서도)\n- 버튼이 안 보이면 설정에 이유가 나와요",
-  "url": "https://raw.githubusercontent.com/kkumanix/total-calendar/main/DeskCal-app-1.9.61.zip",
-  "sha256": "8c03f74902583214757f33d5d98021889fb8544f07ffd011005325a8cdcde316",
-  "size": 27488255
+  "notes": "- Outlook·Google에 똑같이 있는 일정은 한 번만 보여요 (설정에서 끄고 켜기)\n- 새 버전이 나오면 달력 위쪽 빨간 '업데이트' 버튼과 설정 NEW 표시",
+  "url": "https://raw.githubusercontent.com/kkumanix/total-calendar/main/DeskCal-app-1.9.62.zip",
+  "sha256": "ebbc569b5f2bb8d56b374aea642308f3838d6ccad9d4449fbcc8cdd869672710",
+  "size": 27489236
 }
