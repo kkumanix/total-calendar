@@ -1,8 +1,8 @@
 {
-  "version": "1.9.59",
+  "version": "1.9.60",
   "date": "2026-12-02",
   "notes": "- Google 계정 연결을 허락한 시험 사용자에게도 열었어요",
-  "url": "https://raw.githubusercontent.com/kkumanix/total-calendar/main/DeskCal-app-1.9.59.zip",
-  "sha256": "189a4f9b0b3ccaa6b65ba024912ad3f571f98d851610d6f1a29cf54243519eef",
-  "size": 27487428
+  "url": "https://raw.githubusercontent.com/kkumanix/total-calendar/main/DeskCal-app-1.9.60.zip",
+  "sha256": "320a50b4a0fff5562dcd37f02cd8445f71625dd1a215129974cfb53dc128fe7f",
+  "size": 27487342
 }
