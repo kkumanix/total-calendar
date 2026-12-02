@@ -1,9 +1,9 @@
 {
-  "version": "3.1.24",
+  "version": "3.1.25",
   "minNative": 22,
   "date": "2026-12-02",
   "notes": "Google 계정 연결을 허락한 시험 사용자에게도 열었어요",
-  "url": "https://raw.githubusercontent.com/kkumanix/total-calendar/main/android/TotalCalendar-web-3.1.24.zip",
-  "sha256": "efc3ceb348c965270a80a3199cc7f605ecd0544563b7b08a78b77c891f24012a",
-  "size": 958736
+  "url": "https://raw.githubusercontent.com/kkumanix/total-calendar/main/android/TotalCalendar-web-3.1.25.zip",
+  "sha256": "15ee2c95b1535161561fee3cebdf91412c081e0a01507773925a6988e82a8965",
+  "size": 958663
 }
