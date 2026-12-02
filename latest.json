@@ -1,8 +1,8 @@
 {
-  "version": "1.9.58",
-  "date": "2026-11-18",
-  "notes": "- Google에 추가한 달력은 설정에서 바로 뺄 수 있어요 (Google 계정 연결 · 한 번 다시 로그인)\n- 공휴일은 버튼 한 번으로 Google 캘린더에 추가",
-  "url": "https://raw.githubusercontent.com/kkumanix/total-calendar/main/DeskCal-app-1.9.58.zip",
-  "sha256": "1708d7e41514e5948d52a0ac7fcd930d2c6f4b4d11406f512f875f31907e9316",
-  "size": 27484223
+  "version": "1.9.59",
+  "date": "2026-12-02",
+  "notes": "- Google 계정 연결을 허락한 시험 사용자에게도 열었어요",
+  "url": "https://raw.githubusercontent.com/kkumanix/total-calendar/main/DeskCal-app-1.9.59.zip",
+  "sha256": "189a4f9b0b3ccaa6b65ba024912ad3f571f98d851610d6f1a29cf54243519eef",
+  "size": 27487428
 }
