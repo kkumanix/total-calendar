@@ -1,9 +1,9 @@
 {
-  "version": "3.1.26",
+  "version": "3.1.27",
   "minNative": 22,
   "date": "2026-12-02",
-  "notes": "Google 계정 연결 확인 개선 · 버튼이 안 보이면 설정에 이유가 나와요",
-  "url": "https://raw.githubusercontent.com/kkumanix/total-calendar/main/android/TotalCalendar-web-3.1.26.zip",
-  "sha256": "6a6c12ed17fdaa903d912a707cc025f11094eecbb168d1f9a5632bcc7a55c8c5",
-  "size": 959423
+  "notes": "Outlook·Google에 똑같이 있는 일정은 한 번만 보여요 · 새 버전 알림 표시",
+  "url": "https://raw.githubusercontent.com/kkumanix/total-calendar/main/android/TotalCalendar-web-3.1.27.zip",
+  "sha256": "4103011f9a3a359c6eca77ea8a9b9c1dc933eee9a0c4e8fb3816aafe3563960c",
+  "size": 959270
 }
